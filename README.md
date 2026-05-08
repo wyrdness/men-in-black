@@ -1,554 +1,215 @@
 # Men in Black
 
-> *"They knew too much about flying saucers."*
+> Mysterious figures in dark suits who, in modern UFO lore beginning with Albert K. Bender (1953), allegedly visit witnesses of UFO sightings to intimidate them into silence; the tradition was popularised in print by Gray Barker and John Keel and has since become deeply embedded in popular culture.
 
-[![API Version](https://img.shields.io/badge/api-v1.0.0-blue)]()
-[![Last Updated](https://img.shields.io/badge/updated-2026--01--14-green)]()
-[![Reports](https://img.shields.io/badge/reports-1500+-orange)]()
-[![Status](https://img.shields.io/badge/status-active-brightgreen)]()
+[![API Version](https://img.shields.io/badge/api-v1.1.0-blue)]() [![Last Updated](https://img.shields.io/badge/updated-2026-05-07-green)]() [![Sightings](https://img.shields.io/badge/sightings-0-orange)]() ![Status](https://img.shields.io/badge/status-active-blue)
 
 ---
-
 ## Quick Reference
 
 | Property | Value |
-|----------|-------|
+|---|---|
 | **ID** | `men-in-black` |
 | **Category** | UFO_UAP |
-| **Classification** | Associated Phenomena / Witness Intimidation |
-| **First Recorded** | 1947 (Post-Roswell era) |
-| **Primary Region** | Global (USA concentration) |
-| **Status** | Active |
+| **Subcategory** | UFO-related contactee tradition |
+| **First recorded** | 1947-06-21 |
+| **Primary range** | Reports are concentrated in the United States, with secondary reports in the United Kingdom, continental Europe, and Latin America |
+| **Status** | active |
 
 ---
-
 ## Overview
 
-Men in Black (MIB) are mysterious individuals dressed in dark suits who allegedly appear after UFO sightings to intimidate, threaten, or warn witnesses into silence. First widely reported in the 1950s following the Roswell incident, MIB are typically described as having pale or olive skin, wearing outdated black suits, and exhibiting strange, sometimes robotic behavior.
-
-They often claim to be government agents but produce dubious or non-existent credentials. Witnesses report feeling intimidated or threatened by these visits, with MIB displaying uncanny knowledge of private details about the witnesses' experiences.
-
-The phenomenon has become deeply embedded in UFO lore and popular culture, though the true nature and origin of MIB remain disputed—theories range from actual government agents conducting surveillance operations to extraterrestrial beings to psychological phenomena triggered by the stress of UFO encounters.
+The Men in Black (MIB) are a recurring motif in modern UFO folklore: pale-skinned figures in dark, dated suits who appear after a UFO sighting or other anomalous experience and warn or intimidate the witness into silence. The tradition is conventionally dated to 1953, when Connecticut ufologist Albert K. Bender — founder of the International Flying Saucer Bureau (IFSB) in 1952 — abruptly closed the IFSB and announced that he had been visited by 'three men in black' who had silenced him. Bender's friend Gray Barker turned the story into the influential book They Knew Too Much About Flying Saucers (1956), and John Keel's later work (notably The Mothman Prophecies, 1975) folded MIB encounters into a broader ultraterrestrial framework. Folklorists such as Peter Rojcewicz and James R. Lewis treat MIB encounters as a 20th-century supernatural-encounter tradition structurally akin to older traditions of devils and demons. The Men in Black franchise (Marvel Comics 1990; Sony films 1997 onward) has made the figures a global pop-cultural icon, somewhat detaching the modern image from the original folklore.
 
 ---
+## Names & Aliases
 
-## Etymology & Names
+| Name | Origin | Meaning |
+|---|---|---|
+| MIB | English | Acronym used in UFO literature |
+| Three Men in Black | English | Phrasing used by Albert K. Bender in his 1962 account |
 
-### Primary Name
-- **Men in Black** — Term popularized in the 1950s UFO research community, referring to the distinctive black suits consistently worn by these mysterious visitors. First widespread use circa 1953 through Albert K. Bender's account.
+## Etymology
 
-### Alternative Names
-
-| Name | Language/Region | Meaning |
-|------|-----------------|---------|
-| MIB | English (Global) | Acronym for Men in Black |
-| Silencers | English (USA) | Named for their alleged purpose |
-| The Three Men | English (USA) | Often appear in groups of three |
-| Dark Suits | English (Global) | Descriptive reference to their attire |
+- **Origin**: English; popularised through Albert K. Bender's account (1953, published 1962) and Gray Barker's They Knew Too Much About Flying Saucers (1956).
+- **Meaning**: A literal description of the figures as 'men' (humanoid) wearing 'black' (dark suits).
+- **First use**: Albert K. Bender's claim of a 1953 visitation; print use in Gray Barker (1956) and Bender's own 1962 book Flying Saucers and the Three Men
 
 ---
+## Related Phenomena
 
-## Classification
-
-### Taxonomy
-```
-Category: UFO_UAP
-├── Type: Associated Phenomena
-├── Subtype: Witness Intimidation
-└── Variant: Post-Contact Entity
-```
-
-### Related Phenomena
-
-| Phenomenon | Relationship | Description |
-|------------|--------------|-------------|
-| [Aliens](/aliens) | Associated | MIB often appear following UFO/alien encounters |
-| [UFO Sightings](/ufo-sightings) | Trigger | MIB visits typically follow UFO sighting reports |
-| [Government Conspiracies](/government-conspiracy) | Potential explanation | May represent covert intimidation operations |
-| [Shadow People](/shadow-people) | Similar | Share characteristics of mysterious, threatening entities |
-| [Mothman](/mothman) | Associated | MIB reported during Mothman wave in Point Pleasant |
+- [Greys](../greys/) — _related_: The other archetypal modern UFO entity
+- [Mothman](../mothman/) — _related_: Often appears in the same Keel-derived ultraterrestrial framework
+- [Black-eyed Children](../black-eyed-children/) — _similar_: Later American supernatural-visitor folklore
+- [Shadow People](../shadow-people/) — _similar_: Other modern dark-figure visitation tradition
 
 ---
+## Physical Description
 
-## Characteristics
+- **Morphology**: Apparently human in form, but with affect and bearing reported as uncanny or 'off' by witnesses.
 
-### Physical Description
-
-| Attribute | Description | Confidence |
-|-----------|-------------|------------|
-| **Height** | 1.65 - 1.85 meters (5'5" - 6'1") | Medium |
-| **Weight** | 60 - 80 kg (132 - 176 lbs) | Low |
-| **Coloration** | Pale/unnaturally white skin, sometimes olive complexion | Medium |
-| **Build** | Thin, gaunt appearance; stiff or awkward movements | Medium |
-
-### Distinguishing Features
+### Features
 
 | Feature | Description | Frequency |
-|---------|-------------|-----------|
-| Attire | Black suits (often outdated/ill-fitting), white shirts, narrow black ties | Always |
-| Skin | Unusually pale, smooth, sometimes plastic-like or artificial appearance | Common |
-| Eyes | Odd, penetrating stare; abnormal or absent blinking | Common |
-| Hair | Sometimes wear wigs that appear artificial or poorly fitted | Occasional |
-| Vehicles | Drive black cars, often vintage Cadillacs/Lincolns in pristine condition | Common |
-| Demeanor | Robotic, stilted behavior; unfamiliar with common objects | Common |
+|---|---|---|
+| Black suits | Out-of-fashion dark suits, often with white shirts and skinny black ties; sometimes wide-brimmed black hats | always |
+| Pale or olive skin | Witnesses report unusually pale, waxy, or olive-tinted skin | common |
+| Strange or robotic affect | Stilted speech, expressionless faces, awkward gait, or apparent unfamiliarity with everyday objects | common |
+| Sunglasses | Often wear black sunglasses even indoors or at night | common |
+| Dubious credentials | Claim to be government agents but produce poor or non-existent identification | common |
+| Black vintage car | Often arrive in an unmarked black vehicle, frequently described as an older Cadillac or Lincoln in pristine condition | common |
 
-### Reported Abilities
+## Reported Abilities
 
-| Ability | Description | Evidence Level |
-|---------|-------------|----------------|
-| Knowledge of private information | Display awareness of details witnesses haven't disclosed publicly | Documented |
-| Appearing and disappearing | Arrive without obvious transportation, leave without trace | Reported |
-| Electronic interference | Presence associated with malfunctioning electronics, cameras, phones | Reported |
-| Intimidation | Create sense of fear or unease through presence and demeanor | Documented |
-| Memory manipulation | Some witnesses report memory gaps after encounters | Speculation |
+| Ability | Description | Frequency | Evidence |
+|---|---|---|---|
+| Surveillance / foreknowledge | Display unaccountable knowledge of the witness's recent UFO experience or private life | common | reported |
+| Telepathic communication | In some accounts (notably Bender), communicate telepathically rather than aloud | occasional | reported |
+| Sudden disappearance | Reportedly arrive and depart in vehicles that vanish from view; sometimes vanish on foot | occasional | reported |
 
-### Behavioral Patterns
+## Behavior
 
-- **Activity Period**: Any time (day or night)
-- **Disposition**: Threatening to neutral
-- **Social Structure**: Usually appear in pairs or groups of three
-- **Approach Method**: 
-  - Knock on witnesses' doors
-  - Appear at witnesses' workplaces
-  - Intercept in public locations
-  - Sometimes phone before appearing
-
-**Typical Actions**:
-- Question witnesses about UFO sightings
-- Warn against further investigation or disclosure
-- Make veiled or overt threats
-- Request or demand physical evidence
-- Display knowledge of witness's private life
-
-**Speech Patterns**:
-- Monotone or stilted delivery
-- Unusual word choices or outdated slang
-- Rehearsed or scripted quality
-- May speak in unison or finish each other's sentences
-
-**Reported Oddities**:
-- Unfamiliar with common objects (door handles, pens, silverware)
-- May attempt to consume inedible items
-- Express confusion about basic human customs
-- Show no knowledge of local geography despite claiming to be local officials
-- Sometimes seen without proper winter clothing in extreme cold
+- **Activity**: variable
+- **Disposition**: aggressive
+- **Social structure**: pack
+- **Habitat**: The witness's home or workplace, Isolated rural roads, Hotel rooms following a sighting
 
 ---
+## Distribution
 
-## Geographic Distribution
+Reports are concentrated in the United States, with secondary reports in the United Kingdom, continental Europe, and Latin America.
 
-### Primary Range
+### Hotspots
 
-Global phenomenon with highest concentration in United States, particularly following UFO waves. Reports documented from numerous countries with active UFO research communities including UK, Australia, Canada, Brazil, Mexico, and Japan.
-
-### Notable Hotspots
-
-| Location | Region | Reports | Notable Period |
-|----------|--------|---------|----------------|
-| Bridgeport, Connecticut | USA | 5+ | 1953 |
-| Point Pleasant, West Virginia | USA | 15+ | 1966-1967 |
-| Old Orchard Beach, Maine | USA | 1 (major) | 1976 |
-| Various UK locations | United Kingdom | 20+ | 1950s-present |
-| Australia | Various | 10+ | 1960s-present |
-
-### Distribution Notes
-
-- Highest density: United States (nationwide)
-- Secondary regions: United Kingdom, Australia, Canada
-- Temporal correlation: Reports increase during UFO waves
-- No clear seasonal pattern
+| Location | Region | Sightings | Peak |
+|---|---|---|---|
+| Bridgeport, Connecticut | Connecticut, United States |  | 1952–1953 |
+| Maury Island, Washington | Washington, United States |  | 1947 |
 
 ---
-
 ## Historical Timeline
 
-### Origins
-
-The MIB phenomenon emerged in the post-World War II era alongside modern UFO sightings. While the specific "Men in Black" archetype is relatively recent, similar figures appear in folklore as agents of supernatural forces or death omens. The phenomenon gained prominence in 1953 with Albert K. Bender's encounters.
-
-### Key Events
-
 | Date | Event | Significance |
-|------|-------|--------------|
-| 1947 | Roswell incident | Beginning of modern UFO era; some claim MIB appeared to witnesses |
-| 1953-09 | Albert K. Bender encounters | Bender visited by three men in black; ceased all UFO research |
-| 1956 | Gray Barker publishes first MIB book | "They Knew Too Much About Flying Saucers" popularized phenomenon |
-| 1965-1967 | Point Pleasant MIB wave | Multiple MIB encounters during Mothman sightings |
-| 1976-09-11 | Dr. Herbert Hopkins encounter | Highly detailed account of bizarre MIB visit |
-| 1980s | Carlos Allende letters | Mysterious correspondent claimed MIB visits |
-| 1997 | "Men in Black" film released | Hollywood blockbuster transformed MIB into pop culture icon |
-| 2000s-present | Digital era reports | Continued reports, possibly influenced by popular culture |
+|---|---|---|
+| 1947-06-21 | Maury Island incident (later determined a hoax); Harold Dahl claims to have been warned by a man in a dark suit not to discuss his alleged UFO sighting | Earliest specifically-cited MIB-style visitation in modern UFO lore |
+| 1952-04-01 | Albert K. Bender founds the International Flying Saucer Bureau (IFSB) in Bridgeport, Connecticut | First major civilian UFO organisation; the institutional setting for the founding MIB story |
+| 1953-01-01 | Bender claims to have been visited by 'three men in black' and abruptly shuts down the IFSB | Founding incident of the modern MIB tradition |
+| 1956-01-01 | Gray Barker publishes They Knew Too Much About Flying Saucers, popularising the Bender story and the MIB motif | First major print presentation of the tradition |
+| 1962-01-01 | Bender publishes Flying Saucers and the Three Men, his own account of the 1953 visitation (after a 'nine years' silence) | Source-text for the canonical Bender story |
+| 1975-01-01 | John Keel publishes The Mothman Prophecies, embedding MIB encounters in his ultraterrestrial framework | Reframes MIB beyond ufology into a wider supernatural context |
+| 1990-01-01 | Marvel Comics (originally Aircel) launches Lowell Cunningham and Sandy Carruthers's The Men in Black | First major fictional adaptation feeding the modern pop image |
+| 1997-07-02 | Sony Pictures releases Men in Black, directed by Barry Sonnenfeld | Global pop-culture entry of the figures |
 
-### Modern Era
+---
+## Notable Sightings
 
-Contemporary MIB reports have evolved, possibly influenced by popular culture representations. Modern accounts range from alleged government surveillance to continued paranormal encounters. The phenomenon remains active in UFO research communities, though the nature and interpretation of reports has shifted. The 1997 film series transformed MIB from frightening phenomenon to comedic pop culture staple, which may have affected how witnesses interpret and report encounters.
+### Albert K. Bender's 'three men in black' ⭐
+> **Date**: 1953-01-01  
+> **Location**: Bender's home in Bridgeport, Connecticut  
+> **Witnesses**: 1 (Albert K. Bender (founder, IFSB))  
+> **Evidence**: Bender's 1962 book; Coworker statements that he 'seemed scared'  
+Bender claimed that, while running the International Flying Saucer Bureau in 1953, he was visited by three men in black suits who communicated with him telepathically, gave him a metal disc, and warned him to stop investigating UFOs. He suffered headaches and did not eat for three days afterward. He told the story publicly in his 1962 book Flying Saucers and the Three Men.
+**Credibility**: low — Founding incident of the MIB tradition; foundational rather than evidentially strong.
+**Sources**: Bender, A. K. (1962), Flying Saucers and the Three Men; Barker, G. (1956), They Knew Too Much About Flying Saucers
 
 ---
 
-## Notable Encounters
-
-### Albert K. Bender Encounter (1953) ⭐
-
-> **Date**: September 1953
-> **Location**: Bridgeport, Connecticut
-> **Witnesses**: 1 (Albert K. Bender, UFO researcher)
-> **Evidence**: Testimony, immediate cessation of UFO activities
-
-Albert K. Bender, founder of the International Flying Saucer Bureau, claimed three men in dark suits visited him at his home. They allegedly confirmed his theories about UFOs, warned him to cease his research, and made him feel physically ill. Bender immediately shut down his organization and refused to discuss UFOs for years.
-
-In his 1962 book, Bender claimed the entities were extraterrestrial rather than human government agents, adding supernatural elements to his original account. The men allegedly appeared in his room, wore black suits, and had glowing eyes.
-
-**Credibility Assessment**: Medium — Established researcher with reputation to lose, verifiable cessation of activities, but later account more sensational than original. No independent corroboration.
-
-**Significance**: This is the foundational case for the MIB phenomenon. Bender's experience, publicized by Gray Barker, launched MIB into UFO lore.
+### Harold Dahl, Maury Island ⭐
+> **Date**: 1947-06-21  
+> **Location**: Maury Island, Puget Sound  
+> **Witnesses**: 1 (Harold Dahl (claimant))  
+> **Evidence**: Dahl's testimony; Kenneth Arnold's investigation report  
+Dahl claimed that following his alleged 21 June 1947 UFO sighting at Maury Island he was approached by a man in a dark suit who told him not to discuss the event. The Maury Island incident as a whole was later determined to be a hoax (Project Blue Book chief Edward J. Ruppelt called it 'the dirtiest hoax in the UFO history'), but Dahl's claim is the earliest cited MIB-style visitation.
+**Credibility**: low — Cited in MIB literature as the earliest specifically MIB-style warning.
+**Sources**: Wikipedia, Maury Island incident; Ruppelt, E. J. (1956), The Report on Unidentified Flying Objects
 
 ---
 
-### Dr. Herbert Hopkins Encounter (1976) ⭐
-
-> **Date**: September 11, 1976
-> **Location**: Old Orchard Beach, Maine
-> **Witnesses**: 1 (Dr. Hopkins, medical doctor and hypnotherapist)
-> **Evidence**: Detailed testimony, family corroboration of similar visits
-
-Dr. Hopkins, consulting as a hypnotherapist on a UFO abduction case, received a phone call from someone claiming to be from a UFO organization. Moments later, a man in a black suit appeared at his door—far too quickly to have called from any reasonable distance.
-
-The visitor had completely hairless, dead-white skin and wore bright red lipstick. He wore an outdated black suit that appeared brand new. His movements were stiff and unnatural. The entity:
-- Demonstrated detailed knowledge of Hopkins' private research
-- Made a coin disappear before Hopkins' eyes
-- Spoke in a monotone, mechanical voice
-- Warned Hopkins to destroy his UFO research materials
-- As he left, his speech became slurred: "My energy is running low... must go now"
-- Walked in a stiff, unnatural manner down the driveway
-
-Hopkins' family later experienced similar visits. The doctor was profoundly disturbed by the encounter and immediately ceased his UFO-related work.
-
-**Credibility Assessment**: Medium-High — Professional witness with strong credentials, extremely detailed account, verifiable impact on witness's activities, bizarre details consistent with other MIB reports. However, no physical evidence beyond testimony.
-
-**Significance**: One of the most detailed and bizarre MIB accounts on record. Hopkins' medical credentials and the specific oddities reported (the "running low on energy" comment, the makeup, the coin trick) make this a cornerstone case in MIB research.
-
----
-
-### Point Pleasant MIB Wave (1966-1967) ⭐
-
-> **Date**: 1966-1967
-> **Location**: Point Pleasant, West Virginia
-> **Witnesses**: 15+ (multiple independent witnesses)
-> **Evidence**: Multiple testimonies, John Keel's contemporary documentation
-
-During the Mothman sighting wave in Point Pleasant, numerous residents reported visits from mysterious men in black suits. These individuals:
-- Questioned witnesses about their experiences
-- Displayed odd, robotic behavior
-- Appeared foreign or unfamiliar with American customs
-- Drove vintage black cars in impossibly perfect condition
-- Sometimes spoke with strange accents or stilted English
-- Knew intimate details about witnesses' lives
-
-Researcher John Keel, investigating the Mothman phenomenon, personally encountered some of these individuals and documented many witness accounts. Some MIB claimed to be from the government or military but could not produce proper identification. Others asked bizarre questions about mundane objects or expressed confusion about common American customs.
-
-Several witnesses reported feeling threatened or intimidated. The MIB activity correlated directly with the Mothman and UFO sightings in the area.
-
-**Credibility Assessment**: Medium — Multiple independent witnesses, contemporary documentation by investigator on scene, consistent pattern of odd behavior, occurred during verified UFO/paranormal wave. However, witnesses may have influenced each other, and some reports may have been exaggerated.
-
-**Significance**: Part of the larger Point Pleasant phenomenon documented in John Keel's "The Mothman Prophecies." Represents a cluster of MIB activity during a major paranormal wave, suggesting connection between MIB and broader UFO/paranormal phenomena.
-
----
-
-*See [/sightings](/sightings) for complete encounter database.*
-
----
 
 ## Evidence
 
-### Physical Evidence
+### Documentary
 
-| Type | Description | Status |
-|------|-------------|--------|
-| Business cards/credentials | Dubious cards with non-existent agencies or fake phone numbers | Documented |
-| Vehicle descriptions | Pristine vintage black Cadillacs/Lincolns with untraceable plates | Reported |
-| Trace evidence | No physical trace evidence has been preserved | None |
-
-### Documentary Evidence
-
-| Type | Description | Status |
-|------|-------------|--------|
-| Witness testimony | Hundreds of detailed accounts from 1950s-present | Extensive |
-| Contemporary notes | John Keel's notes from Point Pleasant | Documented |
-| Government documents | Some declassified docs reference UFO witness surveillance | Partial relevance |
-
-### Photographic/Video Evidence
-
-| Type | Description | Status |
-|------|-------------|--------|
-| Photographs | Very few; most show ordinary men in suits who could be anyone | Inconclusive |
-| Video | No verified video evidence | None |
-
-### Audio Evidence
-
-| Type | Description | Status |
-|------|-------------|--------|
-| Phone calls | Strange threatening calls reported by some witnesses | Reported but unverified |
+| Name | Date | Description | Status |
+|---|---|---|---|
+| Flying Saucers and the Three Men (Bender, 1962) | 1962 | Albert K. Bender's first-person account of the 1953 visitation that founded the MIB tradition. | disputed |
+| They Knew Too Much About Flying Saucers (Barker, 1956) | 1956 | Gray Barker's popular book on Bender, the IFSB, and the MIB tradition. | disputed |
 
 ---
-
 ## Theories & Explanations
 
-### Paranormal/Extraterrestrial Theories
+### Paranormal / Cryptozoological
 
-1. **Extraterrestrial Agents**
-   MIB are extraterrestrial beings attempting to enforce secrecy about alien presence on Earth. Their odd behavior reflects unfamiliarity with human customs and physiology.
-   
-   **Evidence**: Bizarre non-human behavior, advanced knowledge, seemingly supernatural abilities, appearance following UFO encounters
-   
-   **Proponents**: Albert K. Bender (later interpretation), some ufologists
+**Ultraterrestrial / interdimensional visitors** _(John Keel, Albert K. Bender, Jacques Vallée)_
 
-2. **Interdimensional Beings**
-   MIB are entities from another dimension or reality who monitor UFO phenomena and human awareness of it. They may be related to broader paranormal manifestations.
-   
-   **Evidence**: Supernatural elements in encounters, connection to other phenomena like Mothman, dreamlike quality of some encounters
-   
-   **Proponents**: John Keel, Jacques Vallée (implied)
+John Keel's hypothesis that MIB are not extraterrestrials in nuts-and-bolts spacecraft but ultraterrestrial entities with a long folkloric pedigree (devils, fairies, demons) reappearing in modern dress to manipulate witnesses.
 
-3. **Tulpas/Thoughtforms**
-   MIB are manifestations created by collective belief, fear, and expectation in UFO research communities—essentially modern folklore made manifest.
-   
-   **Evidence**: Evolution of reports matching cultural expectations, lack of physical evidence, psychological impact on witnesses
-   
-   **Proponents**: Some Fortean researchers
+**Demonological reading** _(James R. Lewis, Peter Rojcewicz)_
 
-### Government/Conspiracy Theories
+Folklorist James R. Lewis compared MIB accounts with tales of people encountering Lucifer; Peter Rojcewicz read them as 'extraordinary encounter' narratives in the same family as supernatural-being encounters.
 
-1. **Government Agents/Intimidation Program**
-   MIB are actual government agents conducting surveillance and intimidation of UFO witnesses, possibly to protect classified aerospace projects or maintain secrecy about actual UFO investigations.
-   
-   **Evidence**: Cold War era secrecy culture, documented government interest in UFO witnesses, some MIB claims of government affiliation, historical precedent for intelligence operations
-   
-   **Proponents**: Many mainstream ufologists, some skeptical researchers
+### Scientific
 
-2. **Military/Intelligence Disinformation**
-   MIB stories were deliberately created or encouraged by intelligence agencies to add a ridicule factor to UFO research and discourage civilian investigation.
-   
-   **Evidence**: Timing with UFO waves during Cold War, effect of silencing witnesses, pattern matches psychological warfare tactics
-   
-   **Proponents**: Some intelligence historians
+**Government or military counter-intelligence**
 
-### Skeptical Explanations
+MIB are real human agents of an undisclosed government or military programme conducting witness intimidation in the UFO field.
 
-1. **Hoax and Folklore Evolution**
-   The MIB phenomenon is modern folklore that evolved through hoaxes, embellished stories, and cultural transmission. Gray Barker may have fabricated or embellished early accounts for dramatic effect.
-   
-   **Evidence**: Escalation of bizarre details over time, Barker's admitted embellishments, lack of physical evidence, cultural contamination between accounts
-   
-   **Proponents**: Skeptical researchers, folklorists
+### Skeptical
 
-2. **Psychological Phenomena**
-   MIB encounters are psychological experiences triggered by the stress of UFO sightings, combining sleep paralysis, false memories, paranoid ideation, and suggestion.
-   
-   **Evidence**: Dreamlike quality of encounters, impossible or contradictory elements, witnesses often under stress, similarity to sleep paralysis experiences
-   
-   **Proponents**: Psychology researchers, skeptics
+**Hoax and folklore** _(John C. Sherwood, Edward J. Ruppelt, Jerome Clark)_
 
-3. **Misidentified Normal Visitors**
-   Some MIB are ordinary people (insurance salesmen, actual government officials, private investigators) whose appearance was misinterpreted by witnesses primed to expect strange visitors.
-   
-   **Evidence**: Some "MIB" may have been actual officials investigating reports, witness expectations color interpretation, 1950s-60s business attire was commonly dark suits
-   
-   **Proponents**: Skeptical researchers
+MIB are a 20th-century folkloric tradition seeded by hoaxes (Maury Island), elaborated by Bender and Gray Barker, and propagated through pop culture; reports cluster after publicity peaks.
+
+
+## Popular Culture
+
+**Literature**: They Knew Too Much About Flying Saucers — Gray Barker (1956); Flying Saucers and the Three Men — Albert K. Bender (1962); The Mothman Prophecies — John Keel (1975); Operation Trojan Horse — John Keel (1970); The Real Men in Black — Nick Redfern (2011)
+
+**Film / TV**: The X-Files (Fox, 1993–2002, 2016–2018); Men in Black (Sony Pictures, 1997); Men in Black II (2002); Men in Black 3 (2012); Men in Black: International (2019); Men in Black: The Series (Kids' WB, 1997–2001)
+
+**Games**: Men in Black: The Game (1997); Men in Black II: Alien Escape (2002)
+
+**Music**: 'Black Hole Sun' visuals — adjacent imagery; 'Men in Black' theme — Will Smith (1997)
+
+**Other**: Marvel Comics' Men in Black (originating with Aircel, 1990); Wide use of the dark-suit-and-sunglasses trope across television and advertising
 
 ---
+## Research
 
-## Cultural Significance
+### Researchers
 
-### Folklore Connections
-
-The MIB phenomenon taps into deep folkloric traditions:
-- **Death Omens**: Black-clad figures as harbingers of death (European folklore)
-- **Devil Figures**: Satan appearing in black suit to make deals or deliver warnings
-- **Fairy Folk**: Enforcement agents who punish those who reveal fairy secrets
-- **Mysterious Strangers**: Archetypal figures bringing warnings from beyond
-
-The MIB archetype resonates because it combines modern government conspiracy fears with ancient folklore about mysterious enforcers of cosmic secrets.
-
-### Popular Culture
-
-**Literature**:
-- Gray Barker's *They Knew Too Much About Flying Saucers* (1956) — First book on MIB
-- John Keel's *The Mothman Prophecies* (1975) — MIB during Mothman wave
-- Albert K. Bender's *Flying Saucers and the Three Men* (1962)
-- *The Illuminatus! Trilogy* — MIB as conspiracy agents
-- Numerous UFO research books and articles
-
-**Film/TV**:
-- *Men in Black* (1997, 2002, 2012, 2019) — Comedic reimagining as alien police
-- *The X-Files* (1993-2018) — Various MIB-type characters
-- *Dark Skies* (1996-1997) — TV series featuring MIB
-- *Conspiracy Theory* (1997) — References MIB phenomenon
-- *The Mothman Prophecies* (2002) — Includes MIB encounters
-
-**Comics**:
-- *The Men in Black* by Lowell Cunningham (1990) — Basis for film franchise
-- Various UFO-themed comics featuring MIB
-
-**Other Media**:
-- Internet memes and creepypasta
-- Conspiracy theory documentaries
-- Halloween costume staple
-- Symbol of government secrecy in UFO community
-- Video games (*The Secret World*, various conspiracy games)
-
-**Cultural Impact**:
-The 1997 film transformed MIB from a frightening UFO phenomenon into a comedic pop culture icon. This arguably changed the nature of subsequent reports and how witnesses interpret their experiences.
-
----
-
-## Research & Investigation
-
-### Notable Researchers
-
-| Name | Affiliation | Contribution |
-|------|-------------|--------------|
-| Gray Barker | Independent researcher/writer | First book on MIB (1956); popularized the phenomenon (though possibly embellished accounts) |
-| John Keel | Independent researcher/journalist | Documented MIB during Point Pleasant events; proposed paranormal explanation |
-| Albert K. Bender | IFSB founder | Original experiencer whose encounters launched the phenomenon |
-| Jerome Clark | UFO historian | Documented and analyzed MIB reports; historical context |
-| Nick Redfern | Independent researcher/author | Investigated government conspiracy angle |
-
-### Key Publications
-
-- Barker, G. (1956). *They Knew Too Much About Flying Saucers*
-- Bender, A.K. (1962). *Flying Saucers and the Three Men*
-- Keel, J. (1975). *The Mothman Prophecies*
-- Redfern, N. (2011). *The Real Men In Black*
-- Clark, J. (1998). *The UFO Encyclopedia*
+| Name | Affiliation | Contribution | Period |
+|---|---|---|---|
+| Albert K. Bender | International Flying Saucer Bureau (IFSB) | Founding witness of the modern MIB tradition | 1952–1962 |
+| Gray Barker | Independent (Saucerian Books) | Popularised the MIB motif in They Knew Too Much About Flying Saucers (1956) | 1953–1984 |
+| John Keel | Independent | Embedded MIB in his ultraterrestrial framework (Operation Trojan Horse, The Mothman Prophecies) | 1960s–1990s |
+| Jerome Clark | Center for UFO Studies (former) | Encyclopedic, source-critical treatment of MIB in The UFO Encyclopedia | 1980s–present |
+| Peter Rojcewicz | University of the Arts (folklore) | Folkloric analysis of MIB as 'extraordinary encounter' narratives | 1980s–1990s |
+| John C. Sherwood | Independent (former Saucerian author) | Admission that he and Gray Barker had embellished MIB-style stories (2002) | 1960s–2000s |
 
 ### Organizations
 
-MIB research is conducted within broader UFO research organizations rather than dedicated groups. Major UFO organizations like MUFON and CUFOS have documented MIB cases as part of overall UFO investigation.
+- [Center for UFO Studies (CUFOS)](https://www.cufos.org) — Academic-style UFO research and archiving
+- [Mutual UFO Network (MUFON)](https://www.mufon.com) — Field reporting and case-database management for UFO sightings, including MIB-style cases
 
-### Ongoing Research
-
-Contemporary research focuses on:
-- Historical documentation and archiving of accounts
-- Psychological analysis of witness testimony
-- Investigation of potential government surveillance programs
-- Cross-cultural analysis of similar phenomena
-- Relationship between MIB reports and broader UFO waves
-
-The digital age has changed the nature of potential MIB activity, with some researchers investigating online intimidation and harassment of UFO witnesses as a modern evolution of the phenomenon.
+MIB cases continue to be collected by MUFON, NICAP archives, and individual ufologists (e.g. Nick Redfern); folklorists treat them within the wider field of supernatural-encounter studies.
 
 ---
+## Sources
 
-## Critical Analysis
+See [SOURCES.md](SOURCES.md) for the complete bibliography.
 
-### Strengths of the MIB Phenomenon
 
-- Consistent pattern across multiple independent witnesses
-- Accounts predate popular culture representations
-- Some witnesses had credibility and nothing to gain from reporting
-- Correlates with documented UFO activity waves
-- Detailed, specific accounts with verifiable impacts (cessation of research activities)
+## How to Report a Sighting
 
-### Weaknesses & Problems
-
-- No physical evidence has been preserved
-- Gray Barker admitted embellishing some accounts
-- Increase in bizarre details over time suggests folklore evolution
-- Popular culture contamination of later reports
-- Psychological explanations can account for many aspects
-- No verified photographs or recordings
-- Government documents don't confirm organized MIB operations
-
-### Current Scientific Consensus
-
-Mainstream science does not recognize MIB as a genuine phenomenon requiring explanation beyond psychology, folklore, and misidentification. However, the phenomenon remains of interest to:
-- Ufologists studying patterns of witness harassment
-- Psychologists interested in false memories and suggestion
-- Folklorists studying modern myth creation
-- Intelligence historians investigating Cold War surveillance programs
+1. **GitHub Issue**: [Submit Sighting Report](../../issues/new?template=sighting_report.yml)
+2. Provide date, location, witnesses, description, conditions, and any evidence.
 
 ---
-
-## How to Report an Encounter
-
-If you've experienced an MIB encounter, please submit a report:
-
-1. **GitHub Issue**: [Submit MIB Report](../../issues/new?template=mib_report.yml)
-2. **Required Information**:
-   - Date and time (as precise as possible)
-   - Location details
-   - Description of MIB appearance and behavior
-   - Any preceding UFO/paranormal experience
-   - Specific odd details (speech patterns, behavior, clothing)
-   - Any physical evidence (business cards, photos)
-   - Witness information (can be anonymized)
-   - Impact on your activities or wellbeing
-
-**Important**: Document everything immediately after the encounter while details are fresh. Note specific odd details. If you receive business cards or other physical evidence, preserve them. Do not confront or follow MIB.
-
-See [Contributing Guidelines](https://github.com/wyrdness/.github/blob/main/CONTRIBUTING.md) for full submission requirements.
-
----
-
-## API Reference
-
-Machine-readable data is available in [`api.json`](api.json).
-
-### Data Access
-
-```javascript
-// Using WyrdnessAPI
-const wyrd = new WyrdnessAPI();
-const mib = await wyrd.getPhenomenon('men-in-black');
-const encounters = await wyrd.getEncounters('men-in-black');
-```
-
-### Direct Access
-
-```
-Raw JSON: https://raw.githubusercontent.com/wyrdness/men-in-black/main/api.json
-```
-
----
-
-## Sources & References
-
-See [SOURCES.md](SOURCES.md) for complete bibliography.
-
-### Primary Sources
-
-- Barker, G. (1956). *They Knew Too Much About Flying Saucers*. University Books.
-- Keel, J. (1975). *The Mothman Prophecies*. Saturday Review Press.
-- Bender, A.K. (1962). *Flying Saucers and the Three Men*. Saucerian Books.
-
-### Analysis & Research
-
-- Clark, J. (1998). *The UFO Encyclopedia*. Omnigraphics.
-- Redfern, N. (2011). *The Real Men In Black*. New Page Books.
-- Keel, J. (2013). *The Complete Guide to Mysterious Beings*. Anomalist Books.
-
----
-
-## Changelog
-
-| Version | Date | Changes |
-|---------|------|---------|
-| 1.0.0 | 2026-01-14 | Initial release |
-
-See [CHANGELOG.md](CHANGELOG.md) for full history.
-
----
-
 ## License
 
-- **Content**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- **Data**: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+Content: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
+Data: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)  
 
 ---
-
-<div align="center">
-
-*Part of the [Wyrdness](https://github.com/wyrdness) Paranormal Archive*
-
-[Report Encounter](../../issues/new?template=mib_report.yml) • [Suggest Correction](../../issues/new?template=correction.yml) • [Full API](api.json)
-
-</div>
+_Auto-generated from `api.json`. Do not edit by hand — edit `api.json` and run `make repo-docs`._

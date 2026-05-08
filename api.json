@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/men-in-black",
     "maintainers": [
       {
@@ -16,111 +16,329 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "men-in-black",
     "name": "Men in Black",
-    "aliases": [],
-    "category": "UFO_UAP",
-    "subcategory": "characters",
-    "tags": [
-      "folklore",
-      "mythology"
+    "aliases": [
+      { "name": "MIB", "language": "English", "meaning": "Acronym used in UFO literature" },
+      { "name": "Three Men in Black", "language": "English", "meaning": "Phrasing used by Albert K. Bender in his 1962 account" }
     ],
-    "status": "documented",
+    "category": "UFO_UAP",
+    "subcategory": "UFO-related contactee tradition",
+    "tags": [
+      "ufo",
+      "ufology",
+      "contactee",
+      "1950s",
+      "albert-bender",
+      "gray-barker",
+      "john-keel",
+      "intimidation",
+      "conspiracy"
+    ],
+    "status": "active",
     "description": {
-      "summary": "Men in Black (MIB) are mysterious individuals dressed in dark suits who allegedly appear after UFO sightings to intimidate, threaten, or warn witnesses into silence.",
-      "full": "Men in Black (MIB) are mysterious individuals dressed in dark suits who allegedly appear after UFO sightings to intimidate, threaten, or warn witnesses into silence. First widely reported in the 1950s following the Roswell incident, MIB are typically described as having pale or olive skin, wearing outdated black suits, and exhibiting strange, sometimes robotic behavior. They often claim to be government agents but produce dubious or non-existent credentials. Witnesses report feeling intimidated or threatened by these visits, with MIB displaying uncanny knowledge of private details about the witnesses' experiences. The phenomenon has become deeply embedded in UFO lore and popular culture, though the true nature and origin of MIB remain disputed—theories range from actual government agents conducting surveillance operations to extraterrestrial beings to psychological phenomena triggered by the stress of UFO encounters."
+      "summary": "Mysterious figures in dark suits who, in modern UFO lore beginning with Albert K. Bender (1953), allegedly visit witnesses of UFO sightings to intimidate them into silence; the tradition was popularised in print by Gray Barker and John Keel and has since become deeply embedded in popular culture.",
+      "full": "The Men in Black (MIB) are a recurring motif in modern UFO folklore: pale-skinned figures in dark, dated suits who appear after a UFO sighting or other anomalous experience and warn or intimidate the witness into silence. The tradition is conventionally dated to 1953, when Connecticut ufologist Albert K. Bender — founder of the International Flying Saucer Bureau (IFSB) in 1952 — abruptly closed the IFSB and announced that he had been visited by 'three men in black' who had silenced him. Bender's friend Gray Barker turned the story into the influential book They Knew Too Much About Flying Saucers (1956), and John Keel's later work (notably The Mothman Prophecies, 1975) folded MIB encounters into a broader ultraterrestrial framework. Folklorists such as Peter Rojcewicz and James R. Lewis treat MIB encounters as a 20th-century supernatural-encounter tradition structurally akin to older traditions of devils and demons. The Men in Black franchise (Marvel Comics 1990; Sony films 1997 onward) has made the figures a global pop-cultural icon, somewhat detaching the modern image from the original folklore."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "English; popularised through Albert K. Bender's account (1953, published 1962) and Gray Barker's They Knew Too Much About Flying Saucers (1956).",
+      "meaning": "A literal description of the figures as 'men' (humanoid) wearing 'black' (dark suits).",
+      "first_use": "Albert K. Bender's claim of a 1953 visitation; print use in Gray Barker (1956) and Bender's own 1962 book Flying Saucers and the Three Men"
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "UFO_UAP",
-      "type": "characters",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "UFO-related contactee phenomenon",
+      "subtype": "Intimidation visitor",
+      "variant": "Modern American (1953–)"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "greys", "name": "Greys", "relationship": "related", "description": "The other archetypal modern UFO entity" },
+      { "id": "mothman", "name": "Mothman", "relationship": "related", "description": "Often appears in the same Keel-derived ultraterrestrial framework" },
+      { "id": "black-eyed-children", "name": "Black-eyed Children", "relationship": "similar", "description": "Later American supernatural-visitor folklore" },
+      { "id": "shadow-people", "name": "Shadow People", "relationship": "similar", "description": "Other modern dark-figure visitation tradition" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "features": [
+        { "feature": "Black suits", "description": "Out-of-fashion dark suits, often with white shirts and skinny black ties; sometimes wide-brimmed black hats", "frequency": "always" },
+        { "feature": "Pale or olive skin", "description": "Witnesses report unusually pale, waxy, or olive-tinted skin", "frequency": "common" },
+        { "feature": "Strange or robotic affect", "description": "Stilted speech, expressionless faces, awkward gait, or apparent unfamiliarity with everyday objects", "frequency": "common" },
+        { "feature": "Sunglasses", "description": "Often wear black sunglasses even indoors or at night", "frequency": "common" },
+        { "feature": "Dubious credentials", "description": "Claim to be government agents but produce poor or non-existent identification", "frequency": "common" },
+        { "feature": "Black vintage car", "description": "Often arrive in an unmarked black vehicle, frequently described as an older Cadillac or Lincoln in pristine condition", "frequency": "common" }
+      ],
+      "morphology": "Apparently human in form, but with affect and bearing reported as uncanny or 'off' by witnesses."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Surveillance / foreknowledge", "description": "Display unaccountable knowledge of the witness's recent UFO experience or private life", "frequency": "common", "evidence_level": "reported" },
+      { "ability": "Telepathic communication", "description": "In some accounts (notably Bender), communicate telepathically rather than aloud", "frequency": "occasional", "evidence_level": "reported" },
+      { "ability": "Sudden disappearance", "description": "Reportedly arrive and depart in vehicles that vanish from view; sometimes vanish on foot", "frequency": "occasional", "evidence_level": "reported" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "variable",
+      "disposition": "aggressive",
+      "social_structure": "pack",
+      "habitat_preference": ["The witness's home or workplace", "Isolated rural roads", "Hotel rooms following a sighting"],
+      "patterns": [
+        "Visit shortly after a UFO sighting or contact event",
+        "Arrive in groups of three (a pattern set by Bender's 1953 account)",
+        "Issue warnings or threats; depart without overt violence"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Reports are concentrated in the United States, with secondary reports in the United Kingdom, continental Europe, and Latin America.",
+      "continents": ["North America", "Europe", "South America"],
+      "countries": ["United States", "United Kingdom", "Brazil", "Mexico"],
+      "regions": ["New England", "American Midwest and Mid-Atlantic", "Pacific Northwest"]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Bridgeport, Connecticut",
+        "location": {
+          "description": "Home of Albert K. Bender and headquarters of the International Flying Saucer Bureau",
+          "country": "United States",
+          "region": "Connecticut",
+          "coordinates": { "latitude": 41.1865, "longitude": -73.1952 }
+        },
+        "peak_period": "1952–1953",
+        "notes": "Site of the founding 1953 Bender encounter"
+      },
+      {
+        "name": "Maury Island, Washington",
+        "location": {
+          "description": "Maury Island, Puget Sound, site of the 1947 Harold Dahl claim",
+          "country": "United States",
+          "region": "Washington",
+          "coordinates": { "latitude": 47.39, "longitude": -122.43 }
+        },
+        "peak_period": "1947",
+        "notes": "Earliest specifically-cited 'man in dark suit' warning in modern UFO lore (later determined a hoax)"
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
-        "circa": true,
-        "source": "Traditional folklore"
-      }
+        "date": "1947-06-21",
+        "circa": false,
+        "source": "Harold Dahl's account of the Maury Island incident, in which a man in a dark suit warned him not to discuss the sighting"
+      },
+      "peak_activity_periods": [
+        { "period": "1953–1970s", "description": "Original Bender / Barker / Keel cycle establishes the canonical MIB image" },
+        { "period": "1990s–present", "description": "Marvel Comics (1990) and the Sony Men in Black film franchise (1997–) make the figures a global pop-cultural icon" }
+      ]
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "A 20th-century American contribution to a long folkloric tradition of mysterious visitors who silence supernatural witnesses (devils, fairies, and similar in older folklore).",
+      "earliest_accounts": "Harold Dahl's 1947 Maury Island claim; Albert K. Bender's 1953 IFSB encounter remains the canonical founding incident.",
+      "folklore_connections": "Folklorists (Peter Rojcewicz, James R. Lewis) compare MIB encounters with traditional supernatural-visitor narratives; John Keel embedded them in his ultraterrestrial framework alongside Mothman, Indrid Cold, and similar."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1947-06-21", "event": "Maury Island incident (later determined a hoax); Harold Dahl claims to have been warned by a man in a dark suit not to discuss his alleged UFO sighting", "significance": "Earliest specifically-cited MIB-style visitation in modern UFO lore", "source": "Wikipedia, Maury Island incident" },
+      { "date": "1952-04-01", "event": "Albert K. Bender founds the International Flying Saucer Bureau (IFSB) in Bridgeport, Connecticut", "significance": "First major civilian UFO organisation; the institutional setting for the founding MIB story", "source": "Wikipedia, Albert K. Bender" },
+      { "date": "1953-01-01", "event": "Bender claims to have been visited by 'three men in black' and abruptly shuts down the IFSB", "significance": "Founding incident of the modern MIB tradition", "source": "Wikipedia, Albert K. Bender" },
+      { "date": "1956-01-01", "event": "Gray Barker publishes They Knew Too Much About Flying Saucers, popularising the Bender story and the MIB motif", "significance": "First major print presentation of the tradition", "source": "Barker, G. (1956)" },
+      { "date": "1962-01-01", "event": "Bender publishes Flying Saucers and the Three Men, his own account of the 1953 visitation (after a 'nine years' silence)", "significance": "Source-text for the canonical Bender story", "source": "Bender, A. K. (1962)" },
+      { "date": "1975-01-01", "event": "John Keel publishes The Mothman Prophecies, embedding MIB encounters in his ultraterrestrial framework", "significance": "Reframes MIB beyond ufology into a wider supernatural context", "source": "Keel, J. (1975)" },
+      { "date": "1990-01-01", "event": "Marvel Comics (originally Aircel) launches Lowell Cunningham and Sandy Carruthers's The Men in Black", "significance": "First major fictional adaptation feeding the modern pop image", "source": "Aircel / Marvel Comics" },
+      { "date": "1997-07-02", "event": "Sony Pictures releases Men in Black, directed by Barry Sonnenfeld", "significance": "Global pop-culture entry of the figures", "source": "Sony Pictures" }
+    ],
+    "modern_era": "MIB encounters continue to be reported in ufological circles and remain a staple of paranormal television. Most contemporary scholarship (folklore, religious studies) treats them as a 20th-century American supernatural-visitor tradition rather than as evidence of an actual government or extraterrestrial programme."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
       "verified": 0,
       "disputed": 0,
-      "debunked": 0
+      "debunked": 0,
+      "date_range": { "earliest": "1947-06-21", "latest": "present" }
     },
-    "notable": [],
+    "notable": [
+      {
+        "id": "men-in-black-sighting-1953-bender",
+        "name": "Albert K. Bender's 'three men in black'",
+        "date": { "value": "1953-01-01", "precision": "approximate" },
+        "location": {
+          "description": "Bender's home in Bridgeport, Connecticut",
+          "country": "United States",
+          "region": "Connecticut",
+          "locality": "Bridgeport",
+          "coordinates": { "latitude": 41.1865, "longitude": -73.1952, "precision": "approximate" }
+        },
+        "witnesses": { "count": 1, "types": ["Albert K. Bender (founder, IFSB)"], "credibility_factors": ["Public organisational role", "Coworkers reported he was visibly frightened"] },
+        "description": "Bender claimed that, while running the International Flying Saucer Bureau in 1953, he was visited by three men in black suits who communicated with him telepathically, gave him a metal disc, and warned him to stop investigating UFOs. He suffered headaches and did not eat for three days afterward. He told the story publicly in his 1962 book Flying Saucers and the Three Men.",
+        "conditions": { "weather": "Not specified", "visibility": "Not specified", "time_of_day": "Not specified", "duration": "Brief" },
+        "evidence": ["Bender's 1962 book", "Coworker statements that he 'seemed scared'"],
+        "credibility": { "rating": "low", "factors": ["Single witness", "Account given nine years after the alleged event", "Wikipedia notes some scholars treat the experience as possibly a dream"], "notes": "Founding incident of the MIB tradition; foundational rather than evidentially strong." },
+        "sources": ["Bender, A. K. (1962), Flying Saucers and the Three Men", "Barker, G. (1956), They Knew Too Much About Flying Saucers"],
+        "featured": true
+      },
+      {
+        "id": "men-in-black-sighting-1947-maury-island",
+        "name": "Harold Dahl, Maury Island",
+        "date": { "value": "1947-06-21", "precision": "exact" },
+        "location": {
+          "description": "Maury Island, Puget Sound",
+          "country": "United States",
+          "region": "Washington",
+          "coordinates": { "latitude": 47.39, "longitude": -122.43, "precision": "approximate" }
+        },
+        "witnesses": { "count": 1, "types": ["Harold Dahl (claimant)"], "credibility_factors": ["Investigated by Kenneth Arnold and the FBI", "Concluded a hoax"] },
+        "description": "Dahl claimed that following his alleged 21 June 1947 UFO sighting at Maury Island he was approached by a man in a dark suit who told him not to discuss the event. The Maury Island incident as a whole was later determined to be a hoax (Project Blue Book chief Edward J. Ruppelt called it 'the dirtiest hoax in the UFO history'), but Dahl's claim is the earliest cited MIB-style visitation.",
+        "conditions": { "weather": "Not specified", "visibility": "Daylight", "time_of_day": "Day", "duration": "Brief" },
+        "evidence": ["Dahl's testimony", "Kenneth Arnold's investigation report"],
+        "credibility": { "rating": "low", "factors": ["Underlying incident determined a hoax", "Single witness account"], "notes": "Cited in MIB literature as the earliest specifically MIB-style warning." },
+        "sources": ["Wikipedia, Maury Island incident", "Ruppelt, E. J. (1956), The Report on Unidentified Flying Objects"],
+        "featured": true
+      }
+    ],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "men-in-black-evidence-bender-1962",
+        "type": "memoir",
+        "name": "Flying Saucers and the Three Men (Bender, 1962)",
+        "date": "1962",
+        "description": "Albert K. Bender's first-person account of the 1953 visitation that founded the MIB tradition.",
+        "status": "disputed",
+        "analysis": "Treated as the canonical MIB text; even contemporary ufologists (e.g. John C. Sherwood) regard parts of the Bender / Barker tradition as deliberately embellished.",
+        "source": "Bender, A. K. (1962)"
+      },
+      {
+        "id": "men-in-black-evidence-barker-1956",
+        "type": "book",
+        "name": "They Knew Too Much About Flying Saucers (Barker, 1956)",
+        "date": "1956",
+        "description": "Gray Barker's popular book on Bender, the IFSB, and the MIB tradition.",
+        "status": "disputed",
+        "analysis": "Sherwood (2002) acknowledged that he and Barker had collaboratively elaborated some MIB-style stories.",
+        "source": "Barker, G. (1956)"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "paranormal": [
+      {
+        "name": "Ultraterrestrial / interdimensional visitors",
+        "description": "John Keel's hypothesis that MIB are not extraterrestrials in nuts-and-bolts spacecraft but ultraterrestrial entities with a long folkloric pedigree (devils, fairies, demons) reappearing in modern dress to manipulate witnesses.",
+        "proponents": ["John Keel", "Albert K. Bender", "Jacques Vallée"],
+        "evidence_cited": ["Continuity with older supernatural-visitor folklore", "Reported uncanny affect and unaccountable foreknowledge"]
+      },
+      {
+        "name": "Demonological reading",
+        "description": "Folklorist James R. Lewis compared MIB accounts with tales of people encountering Lucifer; Peter Rojcewicz read them as 'extraordinary encounter' narratives in the same family as supernatural-being encounters.",
+        "proponents": ["James R. Lewis", "Peter Rojcewicz"],
+        "evidence_cited": ["Structural parallels with older supernatural-visitor tales"]
+      }
+    ],
+    "scientific": [
+      {
+        "name": "Government or military counter-intelligence",
+        "description": "MIB are real human agents of an undisclosed government or military programme conducting witness intimidation in the UFO field.",
+        "proponents": [],
+        "evidence_cited": ["Some witnesses report visitors who claim to be from government agencies", "Counter-intelligence interest in early UFO groups (e.g. NICAP, IFSB) is historically documented"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "Hoax and folklore",
+        "description": "MIB are a 20th-century folkloric tradition seeded by hoaxes (Maury Island), elaborated by Bender and Gray Barker, and propagated through pop culture; reports cluster after publicity peaks.",
+        "proponents": ["John C. Sherwood", "Edward J. Ruppelt", "Jerome Clark"],
+        "evidence_cited": ["Sherwood's admission that he and Barker collaboratively elaborated MIB-style stories", "Ruppelt's 'dirtiest hoax in UFO history' verdict on Maury Island", "Jerome Clark's note that reports 'don't seem to have occurred in the world of consensus reality'"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Modern American UFO contactee tradition (1947–)",
+        "Adjacent supernatural-visitor folklore (Black-eyed Children, Shadow People)"
+      ],
+      "stories": [
+        "Albert K. Bender's 'three men in black' (1953)",
+        "Gray Barker's They Knew Too Much About Flying Saucers (1956)",
+        "John Keel's MIB chapter in The Mothman Prophecies (1975)"
+      ],
+      "beliefs": "Within ufology, opinion ranges from strict skepticism (hoax / folklore) to ultraterrestrial framings; outside ufology, MIB are largely encountered through the Sony film franchise."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
-      "games": [],
-      "other": []
+      "literature": [
+        "They Knew Too Much About Flying Saucers — Gray Barker (1956)",
+        "Flying Saucers and the Three Men — Albert K. Bender (1962)",
+        "The Mothman Prophecies — John Keel (1975)",
+        "Operation Trojan Horse — John Keel (1970)",
+        "The Real Men in Black — Nick Redfern (2011)"
+      ],
+      "film_tv": [
+        "The X-Files (Fox, 1993–2002, 2016–2018)",
+        "Men in Black (Sony Pictures, 1997)",
+        "Men in Black II (2002)",
+        "Men in Black 3 (2012)",
+        "Men in Black: International (2019)",
+        "Men in Black: The Series (Kids' WB, 1997–2001)"
+      ],
+      "games": [
+        "Men in Black: The Game (1997)",
+        "Men in Black II: Alien Escape (2002)"
+      ],
+      "music": [
+        "'Black Hole Sun' visuals — adjacent imagery",
+        "'Men in Black' theme — Will Smith (1997)"
+      ],
+      "other": [
+        "Marvel Comics' Men in Black (originating with Aircel, 1990)",
+        "Wide use of the dark-suit-and-sunglasses trope across television and advertising"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
-    "organizations": [],
-    "ongoing_studies": "None documented"
+    "researchers": [
+      { "name": "Albert K. Bender", "affiliation": "International Flying Saucer Bureau (IFSB)", "contribution": "Founding witness of the modern MIB tradition", "period": "1952–1962" },
+      { "name": "Gray Barker", "affiliation": "Independent (Saucerian Books)", "contribution": "Popularised the MIB motif in They Knew Too Much About Flying Saucers (1956)", "period": "1953–1984" },
+      { "name": "John Keel", "affiliation": "Independent", "contribution": "Embedded MIB in his ultraterrestrial framework (Operation Trojan Horse, The Mothman Prophecies)", "period": "1960s–1990s" },
+      { "name": "Jerome Clark", "affiliation": "Center for UFO Studies (former)", "contribution": "Encyclopedic, source-critical treatment of MIB in The UFO Encyclopedia", "period": "1980s–present" },
+      { "name": "Peter Rojcewicz", "affiliation": "University of the Arts (folklore)", "contribution": "Folkloric analysis of MIB as 'extraordinary encounter' narratives", "period": "1980s–1990s" },
+      { "name": "John C. Sherwood", "affiliation": "Independent (former Saucerian author)", "contribution": "Admission that he and Gray Barker had embellished MIB-style stories (2002)", "period": "1960s–2000s" }
+    ],
+    "organizations": [
+      { "name": "Center for UFO Studies (CUFOS)", "url": "https://www.cufos.org", "focus": "Academic-style UFO research and archiving" },
+      { "name": "Mutual UFO Network (MUFON)", "url": "https://www.mufon.com", "focus": "Field reporting and case-database management for UFO sightings, including MIB-style cases" }
+    ],
+    "ongoing_studies": "MIB cases continue to be collected by MUFON, NICAP archives, and individual ufologists (e.g. Nick Redfern); folklorists treat them within the wider field of supernatural-encounter studies."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "barker-1956", "type": "book", "title": "They Knew Too Much About Flying Saucers", "authors": ["Gray Barker"], "publication": "University Books", "date": "1956" },
+    { "id": "bender-1962", "type": "book", "title": "Flying Saucers and the Three Men", "authors": ["Albert K. Bender"], "publication": "Saucerian Books", "date": "1962" },
+    { "id": "keel-1975", "type": "book", "title": "The Mothman Prophecies", "authors": ["John A. Keel"], "publication": "Saturday Review Press", "date": "1975", "isbn": "978-0765342324" },
+    { "id": "keel-1970", "type": "book", "title": "Operation Trojan Horse", "authors": ["John A. Keel"], "publication": "G. P. Putnam's Sons", "date": "1970" },
+    { "id": "redfern-2011", "type": "book", "title": "The Real Men in Black", "authors": ["Nick Redfern"], "publication": "New Page Books", "date": "2011", "isbn": "978-1601631572" },
+    { "id": "ruppelt-1956", "type": "book", "title": "The Report on Unidentified Flying Objects", "authors": ["Edward J. Ruppelt"], "publication": "Doubleday", "date": "1956" },
+    { "id": "wikipedia-mib", "type": "website", "title": "Men in black", "url": "https://en.wikipedia.org/wiki/Men_in_black", "publication": "Wikipedia", "accessed": "2026-05-07" },
+    { "id": "wikipedia-bender", "type": "website", "title": "Albert K. Bender", "url": "https://en.wikipedia.org/wiki/Albert_K._Bender", "publication": "Wikipedia", "accessed": "2026-05-07" },
+    { "id": "wikipedia-maury", "type": "website", "title": "Maury Island incident", "url": "https://en.wikipedia.org/wiki/Maury_Island_incident", "publication": "Wikipedia", "accessed": "2026-05-07" }
+  ]
 }
